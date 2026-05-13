@@ -1,0 +1,10 @@
+POST http://localhost:7071/api/IngestTransaction
+Content-Type: application/json
+
+{
+  "transactionId": "22222222-2222-2222-2222-222222222222",
+  "amount": 100,
+  "currency": "USD",
+  "merchantId": "MERCHANT-001",
+  "timestamp": "2026-05-13T10:00:00Z"
+}

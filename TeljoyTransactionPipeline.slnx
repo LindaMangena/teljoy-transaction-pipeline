@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/TeljoyTransactionPipeline.Functions/">
+    <Project Path="src/TeljoyTransactionPipeline.Functions/TeljoyTransactionPipeline_Functions.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TeljoyTransactionPipeline.Tests/TeljoyTransactionPipeline.Tests.csproj" />
+  </Folder>
+</Solution>
